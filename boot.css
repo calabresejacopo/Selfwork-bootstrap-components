@@ -1,0 +1,98 @@
+*{
+    font-family: "Kanit", sans-serif;
+} 
+h1{
+    font-size: 10vh;
+}
+
+.nav-logo{
+    height: 12vh;
+}
+
+.nav-link:hover{
+    text-decoration: underline;
+}
+
+.bg-cinema{
+    background-image: url('https://www.cinequanon.it/news/wp-content/uploads/2021/01/cinema.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.img-c{
+    height: 80vh;
+}
+
+.card{
+    transition: 0.4s;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+body{
+    background-color: rgb(43, 42, 42);
+}
+.container{
+    background-color: rgb(43, 42, 42);
+}
+
+.lavoraconnoi{
+    border: solid black 2px;
+    width: 50%;
+    margin-left: 25%;
+    margin-bottom: 5vh;
+    padding: 2vh;
+}
+
+
+.facebook{
+    text-decoration: none;
+    color: white;
+}
+.instagram{
+    text-decoration: none;
+    color: white;
+}
+
+form{
+    width: 190vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding:20px;
+    margin: 20px;
+}
+
+@media screen and (max-width:768px)
+{
+    
+    
+    h1{
+        font-size: 3rem;
+        
+    }
+    
+    h2{
+        font-size: 1rem;
+    }
+    form{
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-left: 3vh;
+    }
+    footer{
+        width: 520px;
+    }
+    .img-c{
+        height: 40vh;
+    }
+    
+    
+}
